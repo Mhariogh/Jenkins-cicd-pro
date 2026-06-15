@@ -206,3 +206,4 @@ docker compose down -v     # Stops Jenkins and deletes all data for a clean rese
 ## What comes next
 
 This pipeline stops at building the image. The natural next step is **continuous delivery**: pushing that image to a registry such as Docker Hub, then deploying it. That is the focus of the follow-up project once these four stages feel comfortable.
+# Jenkins-cicd-pro
